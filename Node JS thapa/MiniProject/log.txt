@@ -1,0 +1,9 @@
+URL : /joke | Method : GET" | Time : 3/6/2026, 8:43:22 AM
+URL : /joke | Method : GET" | Time : 3/6/2026, 8:43:49 AM
+URL : / | Method : GET" | Time : 3/6/2026, 8:43:59 AM
+URL : / | Method : GET" | Time : 3/6/2026, 8:44:10 AM
+URL : / | Method : GET" | Time : 3/6/2026, 8:44:13 AM
+URL : / | Method : GET" | Time : 3/6/2026, 8:44:14 AM
+URL : / | Method : GET" | Time : 3/6/2026, 8:44:15 AM
+URL : / | Method : GET" | Time : 3/6/2026, 8:44:16 AM
+URL : /joke | Method : GET" | Time : 3/6/2026, 8:44:17 AM
